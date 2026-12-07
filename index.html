@@ -241,7 +241,7 @@
                     </li>
                     <li>Uz sertifikat se dobija PIN (četvorocifreni broj). Ovaj PIN morate znati da biste
                         koristili sertifikat.</li>
-                    <li>Vodič podrazumeva da posedujete Adobe Acrobat Reader. Alternativno, možete koristiti besplatan
+                    <li>Vodič podrazumeva da posedujete Adobe Acrobat (Reader). Alternativno, možete koristiti besplatan
                         program <a href="https://okular.kde.org/">Okular</a>.
                         Podešavanje Okular programa je slično, a može se detaljno pregledati u oficijalnoj
                         dokumentaciji.</li>
@@ -257,21 +257,47 @@
                         stranice. Posebne verzije postoje za ARM i Intel sisteme. Preuzetu datoteku sačuvajte na trajnoj
                         lokaciji.
                     </li>
+                    <li>Povežite čitač kartica za računar i ubacite ličnu kartu u čitač.</li>
                     <li>Otvorite Adobe Acrobat Reader, i otvorite <em>Preferences</em>, zatim <em>Security</em>, pod
                         <em>Sandbox Protections</em>, isključite opciju <em>Enable Protected Mode At Startup</em>.
                         Zatvorite Adobe Acrobat Reader.
+
+                        <figure>
+                            <img src="./img/acrobat_disable_protected_mode.png">
+                        </figure>
                     </li>
                     <li>
                         Ponovo otvorite Adobe Acrobat Reader. Otvorite <em>Menu</em>, zatim <em>Preferences</em>,
                         <em>Signatures</em>, <em>Identities & Trusted Certificates</em>, pa kliknite na
                         <em>More...</em>. U meniju <em>PKCS#11 Modules and Tokens</em> kliknite na
-                        <em>Attach Module</em> i odaberite modul srb-id-pkcs11 koji ste sačuvali.
+                        <em>Attach Module</em> i upišite putanju do modula srb-id-pkcs11 kog ste sačuvali
+                        (npr. <code>/Users/tijana/Downloads/libsrb-id-pkcs11.arm.dylib</code>).
+                        Modul će se učitati imaćete progled poput sledećeg:
+
+                        <figure>
+                            <img src="./img/acrobat_pkcs11_modules.png">
+                        </figure>
                     </li>
                     <li>
-                        U meniju <em>PKCS#11 Modules and Tokens</em> proširite učitani modul i odaberite token lične
-                        karte. Kliknite na <em>Login</em> i unesite PIN. Nakon uspešne prijave, odaberite sertifikat za
-                        digitalno potpisivanje, kliknite na ikonicu olovke i zatim na <em>Use for Signing</em>. Lična
-                        karta najčešće sadrži dva sertifikata, odaberite sertifikat označen sa <em>Sign</em>.
+                        Dok ste i dalje u meniju <em>PKCS#11 Modules and Tokens</em> odaberite
+                        token lične karte (kartica mora biti u čitaču pri ovom koraku).
+                        Kliknite na <em>Login</em> i unesite PIN. Nakon uspešne prijave, odaberite
+                        sertifikat za digitalno potpisivanje, kliknite na ikonicu olovke (<em>Usage Options</em>)
+                        i zatim na <em>Use for Signing</em>. Lična karta najčešće sadrži dva sertifikata, odaberite
+                        sertifikat označen sa <em>Sign</em>.
+
+                        <figure>
+                            <img src="./img/acrobat_certificates.png">
+                        </figure>
+
+                        Koristeći opciju <em>Certificate Details</em>, otvorite <em>Trust</em> opcije sertifikata.
+                        Kliknite na <em>Add to Trusted Certificates...</em> i označite sve mogućnosti. Izađite iz
+                        <em>Certificate Details</em> prozora, pa ponovo uđite da biste potvrdili da sertifikat omogućava
+                        potpisivanje podataka (<em>Sign documents or data</em>):
+
+                        <figure>
+                            <img src="./img/acrobat_certificate_viewer.png">
+                        </figure>
                     </li>
                 </ol>
             </section>
