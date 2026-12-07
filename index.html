@@ -26,6 +26,7 @@
                 <option value="login-euprava-chrome">se ulogujem na eUpravu koristeći Chrome</option>
                 <option value="login-eporezi">se ulogujem na ePoreze</option>
                 <option value="login-croso-firefox">se ulogujem na CROSO koristeći Firefox</option>
+                <option value="login-esdnevnik-firefox">se ulogujem na esDnevnik koristeći Firefox</option>
                 <option value="sign-pdf">potpišem PDF</option>
                 <option value="sign-xml">potpišem XML</option>
                 <option value="install-bas-celik">instaliram Baš Čelik</option>
@@ -1040,7 +1041,7 @@
                     <li>Povežite čitač kartica za računar i ubacite ličnu kartu u čitač.</li>
                     <li>
                         U pretraživaču otvorite <a href="https://portal.croso.gov.rs/">portal.croso.gov.rs</a>. U donjem
-                        desnom uglu kliknite na dugme za pristup preko eid.go.rs
+                        desnom uglu kliknite na dugme za pristup preko eid.gov.rs
                         <figure>
                             <img src="./img/CROSO.png">
                         </figure>
@@ -1049,12 +1050,73 @@
                         Otvoriće vam se login stranica eUprave. Odaberite opciju za prijavu putem kvalifikovanog
                         elektronskog sertifikata.
                         <figure>
-                            <img src="./img/euprava.png">
+                            <img src="./img/eUprava2.png">
                         </figure>
                         Kliknite na dugme <em>Prijavite se</em>. Pojaviće se polje za unos PIN-a.
                         Nakon što upišete ispravan PIN, pojaviće se lista sa dva sertifikata, vi odaberite sertifikat
                         označen sa <em>Auth</em>. Nakon izbora sertifikata, posle par sekundi bićete preusmereni na
                         CROSO portal.
+                    </li>
+                </ol>
+            </section>
+        </article>
+
+        <article id="login-esdnevnik-firefox-noos">
+            <section class="note">
+                <header>Napomena</header>
+                <ul>
+                    <li>Ovaj vodič prikazuje samo slučaj logovanja na esDnevnik pomoću sertifikata na ličnoj karti
+                        korišćenjem eUprave. Na sličan način se možete ulogovati i sa ConsentID aplikacijom.
+                    </li>
+                </ul>
+            </section>
+            <section class="prerequisites">
+                <header>Preduslovi</header>
+                <ol>
+                    <li>
+                        Da biste mogli da se ulogujete na esDnevnik, potrebno je da posedujete kvalifikovani elektronski
+                        sertifikat na ličnoj karti. Kvalifikovani elektronski sertifikat se može besplatno dobiti u
+                        lokalnom MUP-u podnošenjem zahteva. Kompletan proces je opisan na <a
+                            href="https://ca.mup.gov.rs/ca/ca_cyr/start/kes/">sajtu MUP-a</a>.
+
+                    </li>
+                    <li>Uz svaki sertifikat se dobija PIN (najčešće četvorocifreni broj). Ovaj PIN morate znati da biste
+                        koristili sertifikat.</li>
+                </ol>
+            </section>
+            <section class="installation">
+                <header>Instalacija</header>
+                <ol start="3">
+                    <li>
+                        U Firefox programu instalirajte PKCS#11 modul za ličnu kartu. Ovaj postupak je detaljno
+                        objašnjen u instalacionoj sekciji
+                        <a href="#" onclick="switchUsage('login-euprava-firefox')">uputstva</a> za logovanje na
+                        eUpravu pomoću Firefox-a. Ako ste se već prijavljivali na eUpravu uz pomoć kvalifikovanog
+                        sertifikata, nije potrebno da izvršavate instalacione korake.
+                    </li>
+                </ol>
+            </section>
+            <section class="usage">
+                <header>Upotreba</header>
+                <ol start="4">
+                    <li>Povežite čitač kartica za računar i ubacite ličnu kartu u čitač.</li>
+                    <li>
+                        U pretraživaču otvorite <a href="https://esdnevnik.rs/">esdnevnik.rs</a>.
+                        Kliknite na dugme za pristup preko portala eid.gov.rs
+                        <figure>
+                            <img src="./img/esDnevnik.png">
+                        </figure>
+                    </li>
+                    <li>
+                        Otvoriće vam se login stranica eUprave. Odaberite opciju za prijavu putem kvalifikovanog
+                        elektronskog sertifikata.
+                        <figure>
+                            <img src="./img/eUprava2.png">
+                        </figure>
+                        Kliknite na dugme <em>Prijavite se</em>. Pojaviće se polje za unos PIN-a.
+                        Nakon što upišete ispravan PIN, pojaviće se lista sa dva sertifikata, vi odaberite sertifikat
+                        označen sa <em>Auth</em>. Nakon izbora sertifikata, posle par sekundi bićete preusmereni na
+                        esDnevnik.
                     </li>
                 </ol>
             </section>
